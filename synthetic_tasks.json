@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "name": "example_products_total_value",
+      "ddl": "CREATE TABLE products (id INTEGER PRIMARY KEY, name TEXT, price INTEGER, qty INTEGER);\nINSERT INTO products VALUES (1,'Pen',2,10),(2,'Notebook',5,3),(3,'Book',12,1);",
+      "question": "What is the total inventory value (sum of price * qty) across all products?",
+      "gold_sql": "SELECT SUM(price * qty) FROM products;",
+      "tags": ["aggregate"]
+    }
+  ]
+}
+
+
